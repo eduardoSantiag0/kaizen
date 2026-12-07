@@ -7,6 +7,7 @@
 | [**kaizen-companion**](https://github.com/eduardoSantiag0/kaizen-companion) | Backend — Telegram bot, orchestration, database | Self-hosted VM (Docker Compose + Caddy) |
 | [**kaizen-miniapp**](https://github.com/eduardoSantiag0/kaizen-miniapp) | Frontend — Telegram Mini App for practicing mistakes | Vercel |
 | [**kaizen-runpod-katago**](https://github.com/eduardoSantiag0/kaizen-runpod-katago) | GPU worker — runs the KataGo engine | RunPod Serverless |
+| [**kaizen-exercise-clustering**](https://github.com/eduardoSantiag0/kaizen-exercise-clustering) | Machine Learning — unsupervised clustering of Go exercises using K-means and Self-Organizing Maps (SOM) | Research / Experimental |
 
 ---
 
